@@ -1,0 +1,17 @@
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\bin\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.exe
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\bin\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.deps.json
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\bin\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.runtimeconfig.json
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\bin\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.dll
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\bin\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.pdb
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.Form1.resources
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.Properties.Resources.resources
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.csproj.GenerateResource.cache
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.AssemblyInfoInputs.cache
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.AssemblyInfo.cs
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.csproj.CoreCompileInputs.cache
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.dll
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\refint\TaşKağıtMakas_Oyunu.dll
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.pdb
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\TaşKağıtMakas_Oyunu.genruntimeconfig.cache
+C:\Users\aslik\OneDrive\Masaüstü\TaşKağıtMakas_Oyunu\TaşKağıtMakas_Oyunu\obj\Debug\net8.0-windows\ref\TaşKağıtMakas_Oyunu.dll
